@@ -113,16 +113,16 @@ export default function RevenueApp() {
     <div style={{ minHeight: '100vh', background: 'var(--bg)', display: 'flex', flexDirection: 'column' }}>
 
       {/* Header */}
-      <header style={{ background: 'var(--surface)', borderBottom: '1px solid var(--border)', padding: '14px 28px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <div>
-          <div style={{ fontSize: '0.62rem', color: 'var(--faint)', letterSpacing: 2, textTransform: 'uppercase', marginBottom: 2 }}>Muhammed Adediran</div>
-          <div style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--text)', letterSpacing: 0.3 }}>
-            Revenue <span style={{ color: ACCENT }}>Optimization</span> Model
-          </div>
-        </div>
+      <header style={{ background: 'var(--surface)', borderBottom: '1px solid var(--border)', padding: '28px 32px' }}>
+        <h1 style={{ fontSize: '2.1rem', fontWeight: 800, color: '#fff', marginBottom: 8 }}>
+          Revenue Optimization Model
+        </h1>
+        <p style={{ color: '#9ca3f0', fontSize: '1rem', maxWidth: 600, marginBottom: 16 }}>
+          Adjust your pricing inputs and instantly see the optimal price point, discount break-even, scenario outcomes, and a full revenue sensitivity matrix — built for executive pricing decisions.
+        </p>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          {['Pricing Strategy', 'Discount Analysis', 'Scenario Modelling', 'Sensitivity Analysis'].map(t => (
-            <span key={t} style={{ fontSize: '0.65rem', padding: '3px 9px', borderRadius: 20, background: 'rgba(79,70,229,0.1)', border: '1px solid rgba(129,140,248,0.2)', color: ACCENT }}>{t}</span>
+          {['Price Elasticity', 'Discount Impact', 'Scenario Modelling', 'Sensitivity Matrix', 'Margin Analysis'].map(t => (
+            <span key={t} style={{ fontSize: '0.7rem', padding: '4px 11px', borderRadius: 20, background: 'rgba(79,70,229,0.1)', border: '1px solid rgba(129,140,248,0.2)', color: ACCENT }}>{t}</span>
           ))}
         </div>
       </header>
