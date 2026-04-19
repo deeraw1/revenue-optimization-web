@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:       #06070f;
+  --surface:  #0a0c18;
+  --surface2: #0e1020;
+  --border:   #141828;
+  --border2:  #1a2038;
+  --text:     #e8eaf0;
+  --muted:    #8a9ab8;
+  --faint:    #3a4a60;
+  --accent:   #4f46e5;
+  --accent2:  #818cf8;
+  --green:    #22c55e;
+  --red:      #ef4444;
+  --amber:    #f59e0b;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.section-label {
+  font-size: .68rem; font-weight: 700; letter-spacing: 1.8px;
+  text-transform: uppercase; color: var(--accent2); margin-bottom: 4px;
+}
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+
+input[type="number"], input[type="range"] {
+  background: var(--surface2); border: 1px solid var(--border2);
+  border-radius: 8px; color: var(--text); padding: 9px 12px;
+  font-size: .9rem; width: 100%; outline: none; transition: border-color .15s;
+}
+input[type="number"]:focus { border-color: var(--accent2); }
+input[type="range"] { padding: 4px 0; cursor: pointer; accent-color: var(--accent2); }
+
+.field-label {
+  display: block; font-size: .72rem; font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .8px; margin-bottom: 5px;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
